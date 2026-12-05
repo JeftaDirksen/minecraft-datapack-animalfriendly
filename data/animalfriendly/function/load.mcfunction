@@ -1,0 +1,2 @@
+scoreboard objectives add animalfriendly_chance dummy
+scoreboard objectives add animalfriendly_piece dummy
